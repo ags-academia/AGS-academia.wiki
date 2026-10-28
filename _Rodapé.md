@@ -1,0 +1,1 @@
+<img width="553" height="553" alt="Ver as fotos recentes" src="https://github.com/user-attachments/assets/98ff7ed1-2612-44bb-b5dd-c9022029301f" />M
